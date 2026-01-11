@@ -22,7 +22,7 @@ export default function MainTabSceen() {
 
   return (
     <>
-      <Redirect href={"/(home)/call"} />;
+      <Redirect href={"/(home)/call"} />
       <Stack.Screen
         options={{
           headerRight: () => (
